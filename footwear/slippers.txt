@@ -1,0 +1,4 @@
+product:women slippers
+price:299
+stock:85
+category:footwear

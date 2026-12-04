@@ -1,0 +1,4 @@
+product:mens t-shirt
+price:999
+stock:30
+category:clothes

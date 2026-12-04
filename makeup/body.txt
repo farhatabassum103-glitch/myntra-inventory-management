@@ -1,0 +1,3 @@
+product:body lotion price:999
+stock:20
+category:body

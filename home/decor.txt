@@ -1,0 +1,4 @@
+product:wall clock
+price:2999
+stock:10
+category:decor

@@ -1,0 +1,3 @@
+product:facewash price:999
+stock:280
+category:body

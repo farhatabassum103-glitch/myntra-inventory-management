@@ -1,0 +1,3 @@
+product:handscream price:599
+stock:80
+category:body

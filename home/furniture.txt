@@ -1,0 +1,4 @@
+product:study table
+price:5999
+stock:20
+category:furniture

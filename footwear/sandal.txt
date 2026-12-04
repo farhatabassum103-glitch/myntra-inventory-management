@@ -1,0 +1,4 @@
+product:women sandals
+price:799
+stock:75
+category:footwear

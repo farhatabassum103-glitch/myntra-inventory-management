@@ -1,0 +1,45 @@
+product:kids t-shirt
+> price:499
+> stock:20
+> category:clothes
+product:kids t-shirt
+price:499
+stock:20
+category:clothes
+product:mens t-shirt
+price:999
+stock:30
+category:clothes
+product:mens t-shirt
+price:899
+stock:25
+category:clothes
+product:women sandals
+price:799
+stock:75
+category:footwear
+product:sport shoes
+price:899
+stock:25
+category:footwear
+product:women slippers
+price:299
+stock:85
+category:footwear
+product:wall clock
+price:2999
+stock:10
+category:decor
+product:study table
+price:5999
+stock:20
+category:furniture
+product:body lotion price:999
+stock:20
+category:body
+product:facewash price:999
+stock:280
+category:body
+product:handscream price:599
+stock:80
+category:body
